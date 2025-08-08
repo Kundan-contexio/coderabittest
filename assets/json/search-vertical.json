@@ -1,0 +1,769 @@
+{
+  "navigation": {
+    "Dashboards": [
+      {
+        "name": "Dashboard Analytics",
+        "icon": "tabler-smart-home",
+        "url": "#"
+      },
+      {
+        "name": "Dashboard CRM",
+        "icon": "tabler-smart-home",
+        "url": "#"
+      }
+    ],
+    "Layouts": [
+      {
+        "name": "Layout Collapsed menu",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      },
+      {
+        "name": "Layout Content navbar",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      },
+      {
+        "name": "Layout Content nav + Sidebar",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      },
+      {
+        "name": "Layout Without menu",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      },
+      {
+        "name": "Layout Without navbar",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      },
+      {
+        "name": "Layout Fluid",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      },
+      {
+        "name": "Layout Container",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      },
+      {
+        "name": "Layout Blank",
+        "icon": "tabler-layout-sidebar",
+        "url": "#"
+      }
+    ],
+    "Apps": [
+      {
+        "name": "Email",
+        "icon": "tabler-mail",
+        "url": "#"
+      },
+      {
+        "name": "Chat",
+        "icon": "tabler-messages",
+        "url": "#"
+      },
+      {
+        "name": "Calendar",
+        "icon": "tabler-calendar",
+        "url": "#"
+      },
+      {
+        "name": "Kanban",
+        "icon": "tabler-layout-kanban",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce Dashboard",
+        "icon": "tabler-smart-home",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Product",
+        "icon": "tabler-building-factory-2",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Product List",
+        "icon": "tabler-list-details",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Add Product",
+        "icon": "tabler-plus",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Category List",
+        "icon": "tabler-list",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Order List",
+        "icon": "tabler-list",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Orders Details",
+        "icon": "tabler-list-check",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Customers",
+        "icon": "tabler-user",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Customers Overview",
+        "icon": "tabler-list-details",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Customers Security",
+        "icon": "tabler-home-shield",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Customers Address and Billing",
+        "icon": "tabler-map-pin",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Customers Notifications",
+        "icon": "tabler-bell",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Manage Reviews",
+        "icon": "tabler-quote",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Referrals",
+        "icon": "tabler-building-factory-2",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Settings Store Details",
+        "icon": "tabler-building-store",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Settings Store Payments",
+        "icon": "tabler-currency-dollar",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Settings Store Checkout",
+        "icon": "tabler-shopping-cart",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Settings Shipping & Delivery",
+        "icon": "tabler-truck",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Settings Locations",
+        "icon": "tabler-map-pin",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce - Settings Notifications",
+        "icon": "tabler-bell-ringing",
+        "url": "#"
+      },
+      {
+        "name": "Academy - Dashboard",
+        "icon": "tabler-book",
+        "url": "#"
+      },
+      {
+        "name": "Academy - My Course",
+        "icon": "tabler-list",
+        "url": "#"
+      },
+      {
+        "name": "Academy - Course Details",
+        "icon": "tabler-list",
+        "url": "#"
+      },
+      {
+        "name": "User List",
+        "icon": "tabler-list-numbers",
+        "url": "#"
+      },
+      {
+        "name": "User View - Account",
+        "icon": "tabler-user",
+        "url": "#"
+      },
+      {
+        "name": "User View - Security",
+        "icon": "tabler-shield-chevron",
+        "url": "#"
+      },
+      {
+        "name": "User View - Billing & Plans",
+        "icon": "tabler-file-text",
+        "url": "#"
+      },
+      {
+        "name": "User View - Notifications",
+        "icon": "tabler-notification",
+        "url": "#"
+      },
+      {
+        "name": "User View - Connections",
+        "icon": "tabler-brand-google",
+        "url": "#"
+      },
+      {
+        "name": "Roles",
+        "icon": "tabler-shield-checkered",
+        "url": "#"
+      },
+      {
+        "name": "Permission",
+        "icon": "tabler-ban",
+        "url": "#"
+      },
+      {
+        "name": "Logistics Dashboard",
+        "icon": "tabler-truck",
+        "url": "#"
+      },
+      {
+        "name": "Logistics Fleet",
+        "icon": "tabler-car",
+        "url": "#"
+      },
+      {
+        "name": "Invoice List",
+        "icon": "tabler-list-numbers",
+        "url": "#"
+      },
+      {
+        "name": "Invoice Preview",
+        "icon": "tabler-file-text",
+        "url": "#"
+      },
+      {
+        "name": "Invoice Edit",
+        "icon": "tabler-user-plus",
+        "url": "#"
+      },
+      {
+        "name": "Invoice Add",
+        "icon": "tabler-user-plus",
+        "url": "#"
+      }
+    ],
+    "Pages": [
+      {
+        "name": "User Profile",
+        "icon": "tabler-user-circle",
+        "url": "#"
+      },
+      {
+        "name": "User Profile - Teams",
+        "icon": "tabler-users",
+        "url": "#"
+      },
+      {
+        "name": "User Profile - Projects",
+        "icon": "tabler-layout-grid",
+        "url": "#"
+      },
+      {
+        "name": "User Profile - Connections",
+        "icon": "tabler-link",
+        "url": "#"
+      },
+      {
+        "name": "Account Settings - Account",
+        "icon": "tabler-user",
+        "url": "#"
+      },
+      {
+        "name": "Account Settings - Security",
+        "icon": "tabler-shield-chevron",
+        "url": "#"
+      },
+      {
+        "name": "Account Settings - Billing & Plans",
+        "icon": "tabler-file-text",
+        "url": "#"
+      },
+      {
+        "name": "Account Settings - Notifications",
+        "icon": "tabler-notification",
+        "url": "#"
+      },
+      {
+        "name": "Account Settings - Connections",
+        "icon": "tabler-link",
+        "url": "#"
+      },
+      {
+        "name": "FAQ",
+        "icon": "tabler-help",
+        "url": "#"
+      },
+      {
+        "name": "Pricing",
+        "icon": "tabler-diamond",
+        "url": "#"
+      },
+      {
+        "name": "Error",
+        "icon": "tabler-alert-circle",
+        "url": "#"
+      },
+      {
+        "name": "Under Maintenance",
+        "icon": "tabler-barrier-block",
+        "url": "#"
+      },
+      {
+        "name": "Coming Soon",
+        "icon": "tabler-clock",
+        "url": "#"
+      },
+      {
+        "name": "Not Authorized",
+        "icon": "tabler-user-x",
+        "url": "#"
+      },
+      {
+        "name": "Login Basic",
+        "icon": "tabler-login",
+        "url": "#"
+      },
+      {
+        "name": "Login Cover",
+        "icon": "tabler-login",
+        "url": "#"
+      },
+      {
+        "name": "Register Basic",
+        "icon": "tabler-user-plus",
+        "url": "#"
+      },
+      {
+        "name": "Register Cover",
+        "icon": "tabler-user-plus",
+        "url": "#"
+      },
+      {
+        "name": "Register Multi-steps",
+        "icon": "tabler-user-plus",
+        "url": "#"
+      },
+      {
+        "name": "Verify Email Basic",
+        "icon": "tabler-mail",
+        "url": "#"
+      },
+      {
+        "name": "Verify Email Cover",
+        "icon": "tabler-mail",
+        "url": "#"
+      },
+      {
+        "name": "Reset Password Basic",
+        "icon": "tabler-help",
+        "url": "#"
+      },
+      {
+        "name": "Reset Password Cover",
+        "icon": "tabler-help",
+        "url": "#"
+      },
+      {
+        "name": "Forgot Password Basic",
+        "icon": "tabler-question-mark",
+        "url": "#"
+      },
+      {
+        "name": "Forgot Password Cover",
+        "icon": "tabler-question-mark",
+        "url": "#"
+      },
+      {
+        "name": "Two Steps Verification Basic",
+        "icon": "tabler-question-mark",
+        "url": "#"
+      },
+      {
+        "name": "Two Steps Verification Cover",
+        "icon": "tabler-question-mark",
+        "url": "#"
+      },
+      {
+        "name": "Modal Examples",
+        "icon": "tabler-square",
+        "url": "#"
+      },
+      {
+        "name": "Checkout Wizard",
+        "icon": "tabler-shopping-cart",
+        "url": "#"
+      },
+      {
+        "name": "Property Listing Wizard",
+        "icon": "tabler-building-cottage",
+        "url": "#"
+      },
+      {
+        "name": "Create Deal Wizard",
+        "icon": "tabler-gift",
+        "url": "#"
+      }
+    ],
+    "Front Pages": [
+      {
+        "name": "Help Center Front",
+        "icon": "tabler-progress-help",
+        "url": "#"
+      },
+      {
+        "name": "Landing Front",
+        "icon": "tabler-files",
+        "url": "#"
+      },
+      {
+        "name": "Pricing Front",
+        "icon": "tabler-currency-dollar",
+        "url": "#"
+      },
+      {
+        "name": "Checkout Front",
+        "icon": "tabler-check",
+        "url": "#"
+      },
+      {
+        "name": "Payment Front",
+        "icon": "tabler-credit-card",
+        "url": "#"
+      }
+    ],
+    "Components": [
+      {
+        "name": "Tabler",
+        "icon": "tabler-pencil",
+        "url": "#"
+      },
+      {
+        "name": "Font Awesome",
+        "icon": "tabler-typography",
+        "url": "#"
+      },
+      {
+        "name": "Basic Cards",
+        "icon": "tabler-credit-card",
+        "url": "#"
+      },
+      {
+        "name": "Advance Cards",
+        "icon": "tabler-id",
+        "url": "#"
+      },
+      {
+        "name": "Statistics Cards",
+        "icon": "tabler-chart-bar",
+        "url": "#"
+      },
+      {
+        "name": "Analytics Cards",
+        "icon": "tabler-chart-bar",
+        "url": "#"
+      },
+      {
+        "name": "Actions Cards",
+        "icon": "tabler-mouse-2",
+        "url": "#"
+      },
+      {
+        "name": "Accordion",
+        "icon": "tabler-arrows-maximize",
+        "url": "#"
+      },
+      {
+        "name": "Alerts",
+        "icon": "tabler-alert-triangle",
+        "url": "#"
+      },
+      {
+        "name": "Badges",
+        "icon": "tabler-badge",
+        "url": "#"
+      },
+      {
+        "name": "Buttons",
+        "icon": "tabler-circle-plus",
+        "url": "#"
+      },
+      {
+        "name": "Carousel",
+        "icon": "tabler-photo",
+        "url": "#"
+      },
+      {
+        "name": "Collapse",
+        "icon": "tabler-arrows-minimize",
+        "url": "#"
+      },
+      {
+        "name": "Dropdowns",
+        "icon": "tabler-arrow-autofit-height",
+        "url": "#"
+      },
+      {
+        "name": "Footer",
+        "icon": "tabler-layout-bottombar",
+        "url": "#"
+      },
+      {
+        "name": "List Groups",
+        "icon": "tabler-list-numbers",
+        "url": "#"
+      },
+      {
+        "name": "Modals",
+        "icon": "tabler-layout",
+        "url": "#"
+      },
+      {
+        "name": "Navbar",
+        "icon": "tabler-layout-navbar",
+        "url": "#"
+      },
+      {
+        "name": "Offcanvas",
+        "icon": "tabler-layout",
+        "url": "#"
+      },
+      {
+        "name": "Pagination & Breadcrumbs",
+        "icon": "tabler-chevrons-right",
+        "url": "#"
+      },
+      {
+        "name": "Progress",
+        "icon": "tabler-adjustments-horizontal",
+        "url": "#"
+      },
+      {
+        "name": "Spinners",
+        "icon": "tabler-loader-2",
+        "url": "#"
+      },
+      {
+        "name": "Tabs & Pills",
+        "icon": "tabler-server-2",
+        "url": "#"
+      },
+      {
+        "name": "Toasts",
+        "icon": "tabler-box-model",
+        "url": "#"
+      },
+      {
+        "name": "Tooltips & Popovers",
+        "icon": "tabler-message-2",
+        "url": "google"
+      },
+      {
+        "name": "Typography",
+        "icon": "tabler-typography",
+        "url": "#"
+      },
+      {
+        "name": "Avatar",
+        "icon": "tabler-user-circle",
+        "url": "#"
+      },
+      {
+        "name": "BlockUI",
+        "icon": "tabler-window-maximize",
+        "url": "#"
+      },
+      {
+        "name": "Drag & Drop",
+        "icon": "tabler-drag-drop",
+        "url": "#"
+      },
+      {
+        "name": "Media Player",
+        "icon": "tabler-music",
+        "url": "#"
+      },
+      {
+        "name": "Perfect Scrollbar",
+        "icon": "tabler-arrows-move-vertical",
+        "url": "#"
+      },
+      {
+        "name": "Star Ratings",
+        "icon": "tabler-star",
+        "url": "#"
+      },
+      {
+        "name": "SweetAlert2",
+        "icon": "tabler-alert-triangle",
+        "url": "#"
+      },
+      {
+        "name": "Text Divider",
+        "icon": "tabler-separator-horizontal",
+        "url": "#"
+      },
+      {
+        "name": "Timeline Basic",
+        "icon": "tabler-arrows-horizontal",
+        "url": "#"
+      },
+      {
+        "name": "Timeline Fullscreen",
+        "icon": "tabler-arrows-horizontal",
+        "url": "#"
+      },
+      {
+        "name": "Tour",
+        "icon": "tabler-brand-telegram",
+        "url": "#"
+      },
+      {
+        "name": "Treeview",
+        "icon": "tabler-git-fork rotate-180",
+        "url": "#"
+      },
+      {
+        "name": "Miscellaneous",
+        "icon": "tabler-sitemap",
+        "url": "#"
+      }
+    ],
+    "Forms": [
+      {
+        "name": "Basic Inputs",
+        "icon": "tabler-cursor-text",
+        "url": "#"
+      },
+      {
+        "name": "Input groups",
+        "icon": "tabler-arrow-autofit-content",
+        "url": "#"
+      },
+      {
+        "name": "Custom Options",
+        "icon": "tabler-circle",
+        "url": "#"
+      },
+      {
+        "name": "Editors",
+        "icon": "tabler-text-resize",
+        "url": "#"
+      },
+      {
+        "name": "Mark Shepiro",
+        "subtitle": "Admin",
+        "src": "img/avatars/12.png",
+        "url": "#"
+      }
+    ]
+  },
+  "suggestions": {
+    "Popular Searches": [
+      {
+        "name": "Analytics",
+        "icon": "tabler-smart-home",
+        "url": "#"
+      },
+      {
+        "name": "Dashboard",
+        "icon": "tabler-vector-bezier-circle",
+        "url": "#"
+      },
+      {
+        "name": "eCommerce",
+        "icon": "tabler-smart-home",
+        "url": "#"
+      },
+      {
+        "name": "User List",
+        "icon": "tabler-list-numbers",
+        "url": "#"
+      }
+    ],
+    "Apps & Pages": [
+      {
+        "name": "Processed orders",
+        "icon": "tabler-calendar",
+        "url": "#"
+      },
+      {
+        "name": "Return",
+        "icon": "tabler-list-numbers",
+        "url": "#"
+      },
+      {
+        "name": "Unprocessed orders",
+        "icon": "tabler-user",
+        "url": "#"
+      },
+      {
+        "name": "View Consignment",
+        "icon": "tabler-square",
+        "url": "#"
+      }
+    ],
+    "Pages": [
+      {
+        "name": "Inventory Details",
+        "icon": "tabler-typography",
+        "url": "#"
+      },
+      {
+        "name": "Allocated Inventory",
+        "icon": "tabler-id",
+        "url": "#"
+      },
+      {
+        "name": "Return from channel",
+        "icon": "tabler-pencil",
+        "url": "#"
+      },
+      {
+        "name": "Defective Products",
+        "icon": "tabler-id",
+        "url": "#"
+      }
+    ],
+    "Report": [
+      {
+        "name": "Summary Report",
+        "icon": "tabler-file",
+        "url": "#"
+      },
+      {
+        "name": "Comparison Report",
+        "icon": "tabler-checkbox",
+        "url": "#"
+      },
+      {
+        "name": "Navigation Report",
+        "icon": "tabler-text-wrap-disabled",
+        "url": "#"
+      },
+      {
+        "name": "Content Quality Report",
+        "icon": "tabler-chart-line",
+        "url": "#"
+      }
+    ]
+  }
+}

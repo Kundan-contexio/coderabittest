@@ -1,0 +1,12 @@
+.bs-stepper.wizard-modern .bs-stepper-content {
+    background-color: transparent;
+    box-shadow: none!important;
+    padding: 0!important;
+}
+.stepper-inner-wrap {
+    border-radius: 0.375rem;
+    background-color: var(--bs-paper-bg);
+    box-shadow: var(--bs-box-shadow);
+    padding-block: 1.5rem;
+    padding-inline: 1.5rem;
+}
